@@ -1,5 +1,5 @@
 {
-  "generated": 1796677513456,
+  "generated": 1796681073589,
   "permits": [
     {
       "AcceptedByLoginId": "preetam@arcturusinv.com",
@@ -107893,8 +107893,8 @@
           "ResponsibleUserId": 4376,
           "StartPoint": 4,
           "EndPoint": 5,
-          "TargetStartDate": "2026-12-08T19:15:00Z",
-          "TargetEndDate": "2026-12-08T19:30:00Z",
+          "TargetStartDate": "2026-12-08T21:30:00Z",
+          "TargetEndDate": "2026-12-08T21:45:00Z",
           "ActualStartDate": null,
           "ActualEndDate": null,
           "TaskAvailableFlag": "Y",
@@ -107921,7 +107921,7 @@
           "CreatedBy": 6724,
           "DateCreated": "2026-02-25T05:39:49Z",
           "ModifiedBy": 6876,
-          "DateModified": "2026-12-07T19:09:54Z",
+          "DateModified": "2026-12-07T21:16:06Z",
           "ResultId": null,
           "ResultSetDesc": "Pass/PartialPass/Fail/FailFees//NA",
           "Unit": null,
