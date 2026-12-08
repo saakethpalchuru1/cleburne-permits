@@ -1,5 +1,5 @@
 {
-  "generated": 1796749446002,
+  "generated": 1796752962982,
   "permits": [
     {
       "AcceptedByLoginId": "preetam@arcturusinv.com",
@@ -107835,7 +107835,30 @@
           "ExtendExpirationDateFlag": null,
           "ReInsertFlag": null,
           "InsertFlag": null,
-          "CaTaskCommentsItemList": null,
+          "CaTaskCommentsItemList": [
+            {
+              "IsDBValue": "Y",
+              "GeneralComment": null,
+              "UserFlag": "N",
+              "CaseTypeId": null,
+              "CaseType": null,
+              "CaseNumber": null,
+              "IsSingleEntry": false,
+              "CreatedByInternalFlag": "Y",
+              "CreatedByExternalFlag": "N",
+              "CaTaskId": 512105,
+              "CaTaskCommentId": 77283,
+              "CaObjectId": 83541,
+              "CommentId": null,
+              "Commenttext": "Complete island cabinet and secure dish washing machine. ",
+              "CreatedBy": 2133,
+              "DateCreated": "2026-12-08T17:40:26Z",
+              "DateModified": null,
+              "ModifiedBy": null,
+              "CreatedByLoginId": "jack.pullen",
+              "ModifiedByLoginId": ""
+            }
+          ],
           "CaTaskTimeAccountingItemList": null,
           "ConfirmationId": null,
           "IsSingleEntry": false,
@@ -107875,7 +107898,7 @@
           "CY": 3809767.08416407,
           "CZ": null,
           "CaTaskCommentsJsonString": null,
-          "HasComments": false,
+          "HasComments": true,
           "HasCorrections": false,
           "HasTimeAccounting": false,
           "HasRelDocs": false,
@@ -107926,7 +107949,13 @@
           "ResultSetDesc": "Pass/PartialPass/Fail/FailFees//NA",
           "Unit": null,
           "LocationNotes": null,
-          "Comments": []
+          "Comments": [
+            {
+              "text": "Complete island cabinet and secure dish washing machine.",
+              "by": "jack.pullen",
+              "date": "2026-12-08T17:40:26Z"
+            }
+          ]
         },
         {
           "UniqueKeyForAdvQry": null,
